@@ -10,8 +10,8 @@ Before Frontdoor, I led engineering at [**Striga**](https://striga.com) (YC W21)
 <p>
   <a href="https://librai.app">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skdev24/skdev24/master/librai-dark.png">
-      <img width="49%" alt="Librai: read any book in your language" src="https://raw.githubusercontent.com/skdev24/skdev24/master/librai-light.png">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/skdev24/skdev24/master/librai-card-v2-dark.png">
+      <img width="49%" alt="Librai: one book, everyone, every day" src="https://raw.githubusercontent.com/skdev24/skdev24/master/librai-card-v2-light.png">
     </picture>
   </a>
   <a href="https://fitmateai.app">
